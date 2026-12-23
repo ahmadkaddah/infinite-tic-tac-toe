@@ -1,4 +1,12 @@
+<div align="center">
+
 # ⭕ Infinite Tic-Tac-Toe
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+</div>
+
+---
 
 A premium-edition Tic-Tac-Toe game with local play, an AI opponent, and online rooms.
 
@@ -18,12 +26,12 @@ A premium-edition Tic-Tac-Toe game with local play, an AI opponent, and online r
 
 ## Built with | التقنيات المستخدمة
 
-- HTML
-- CSS
-- JavaScript
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## Run locally | التشغيل محلياً
+---
 
-Open `index.html` in your browser.
+<div align="center">
 
-افتح ملف `index.html` في المتصفح.
+Made by [Ahmad Kaddah](https://github.com/ahmadkaddah) ✨
+
+</div>
